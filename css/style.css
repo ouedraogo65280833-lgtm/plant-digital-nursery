@@ -1,0 +1,284 @@
+/* Ce fichier est le seul qui contient tout le code css de ce site */
+
+@import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Playwrite+AU+SA:wght@100..400&display=swap');
+
+/* La modification ci-dessous prend en compte tout le site*/
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Nunito", sans-serif;
+}
+
+body{
+    width: 100%;
+    background-color: #E6F4EB;
+    padding: 0% 0% ;
+}
+
+h1{
+    font-size: 40px;
+    color: black;
+}
+.entete{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    background-color: white;
+}
+
+#theme{
+    background-color: #FCD851;
+    padding: 5px 5px;
+    border-radius: 7px;
+    font-size: 18px;  
+    margin-left: 50px;
+}
+#theme:hover{
+    background-color:#ffc800;
+    transform: scale(1.1);
+}
+
+.entete a{
+    color: black;
+    font-size: 18px;
+    margin: auto;
+}
+
+a{
+    text-decoration: none;
+}
+
+.menu{
+    display: flex;
+    gap: 60px;
+    align-items: center;
+}
+
+.menu a:hover{
+    color: #20c56a;
+}
+
+h2{
+    display: flex;
+    justify-content: center;
+    padding: 2% 0%;
+    font-size: 35px;
+    color: #20c56a;
+}
+
+.text{
+    color: #10ad56;
+    font-size: 22px;
+    padding: 0px 50px;
+    margin-top: 60px;
+    line-height: 1.8;
+}
+
+.images img{
+    max-width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+}
+.images img:hover{
+    transform: scale(1.05);
+}
+.images{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 5px;
+    width: 50%;
+    position: relative;
+    min-height: 500px;
+    right: -650px;
+    bottom: 200px;
+}
+
+.pied{
+    margin-top: 100px;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.bouton{
+margin-top: -200px;
+}
+
+.btn{
+    font-size: 40px;
+    color: black;
+    border-radius: 10px;
+    padding: 8px 30px;
+    border: none;
+    cursor: pointer;
+    background-color: #20c56a;
+    transition: 0.5s
+}
+.btn:hover{
+    background-color: #08f974;
+}
+
+/*Code css du menu */
+.phrase{
+    text-align: center;
+    font-size: 40px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+.step{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-items: center;
+    justify-content: center;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    gap: 30px;
+}
+.step img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.step figcaption{
+    text-align: center;
+    font-size: 18px;
+    margin-top: 15px;
+    color: black;
+    background-color: #6ce58b;
+}
+
+.step img:hover{
+    transform: scale(1.1);
+}
+
+/*-- Les lignes suivantes s'appliquent a toutes les six pages après le menu, la page commentaire n'est pas incluse --*/
+
+.media{
+    display: flex;
+    padding: 10px 15px;
+    gap: 15px;
+}
+
+.media figcaption{
+    text-align: center;
+    padding: 10px 15px;
+    font-size: 18px;
+}
+.media img{
+    max-width: 100%;
+    width: 600px;
+    height: auto;
+    margin-top: 50px;
+    border-radius: 7px;
+}
+
+.media img:hover{
+    transform: scale(1.1);
+}
+
+.video1{
+    max-width: 100%;
+    width: 600px;
+    height: auto;
+}
+
+.video1 video{
+    max-width: 100%;
+    height: auto;
+    border-radius: 7px;
+}
+
+.arg1{
+    margin-top: 100px;
+    margin-bottom: 20px ;
+    font-size: 25px;
+}
+.arg1{
+    border-left: 4px solid #00695c;
+    border-top: 4px solid #00695c;
+    background-color: #FCD851;
+    padding: 30px 10px;
+    border-radius: 7px;
+}
+
+.retour{
+    padding: 20px 20px;
+}
+.ret{
+    padding: 10px 10px;
+    background-color: #FCD851;  
+    font-size: 20px;
+    border-radius: 7px;
+    text-align: center;
+}
+
+.ret a{
+     color: black;
+}
+
+.ret:hover{
+    background-color:#ffc800;
+    transform: scale(1.1);
+}
+
+#conseil{
+    margin-top: 50px;
+    margin-bottom: 40px;
+    padding: 10px 10px;
+    font-size: 25px;
+    border: 4px dashed #00695c;
+    background-color: #FCD851;
+    border-radius: 5px;
+}
+#conseil h2{
+    padding: 10px 10px;
+    
+}
+#conseil a{
+    color: #00695c;
+}
+
+/* Paramètre css du mode sombre*/
+.dark-mode{
+    background-color: black;
+    color: white;
+}
+/*Code css de la page commentaire */
+#commente{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+.listeCommentaires{
+    text-align: center;
+    margin-top: 30px;
+    font-size: 20px;
+}
+.texteCom1{
+    text-align: center;
+    padding: 15px 15px;
+    font-size: 20px;
+}
+
+/*------LA RESPONSIVE AVEC MEDIA QUERY-----*/
+
+@media screen and (max-width: 768px) {
+    header{
+        width: 100%;
+    }
+    h1{
+        font-size: 12px;
+    }
+
+    .entete{ 
+        width: 100%;
+        height: auto;
+    }
+
+
+}
